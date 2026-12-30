@@ -8,11 +8,6 @@ Official PyTorch implementation of **HiGeoNet**.
 
 <img src="assets/fig1.png" alt="HiGeoNet architecture" style="width:800px; max-width:100%;">
 
-
-## Benchmark Results
-
-Pretrained checkpoint links: to be added.
-
 ## Installation
 
 The code was tested with Python 3.10.19, PyTorch 2.1.2, and CUDA 12.1 on an NVIDIA GeForce RTX 4090 GPU.
